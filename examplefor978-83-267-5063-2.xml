@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ONIXMessage release="3.0" xsi:schemaLocation="http://ns.editeur.org/onix/3.0/reference https://e-isbn.pl/IsbnWeb/schemas/ONIX_BookProduct_3.0_reference.xsd" xmlns:eisbn="http://e-isbn.pl" xmlns="http://ns.editeur.org/onix/3.0/reference" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Header>
+        <Sender>
+            <SenderName>Serwis e-ISBN</SenderName>
+            <ContactName>Bożena Wojtas, tel. +48226082410</ContactName>
+            <EmailAddress>bnisbn@bn.org.pl</EmailAddress>
+        </Sender>
+        <MessageNumber>4179</MessageNumber>
+        <SentDateTime>20250909T1701+0000</SentDateTime>
+        <MessageNote>API e-ISBN</MessageNote>
+        <DefaultLanguageOfText>pol</DefaultLanguageOfText>
+    </Header>
+    <Product datestamp="20241021">
+        <RecordReference>pl-eisbn-1747925</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>01</RecordSourceType>
+        <RecordSourceName>NOWA ERA, spółka z o.o.</RecordSourceName>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788326750632</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>01</ProductIDType>
+            <IDTypeName>numer rekordu Biblioteki Narodowej</IDTypeName>
+            <IDValue>b1000005754728</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>BC</ProductForm>
+            <Measure>
+                <MeasureType>01</MeasureType>
+                <Measurement>24</Measurement>
+                <MeasureUnitCode>cm</MeasureUnitCode>
+            </Measure>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>Oblicza geografii 3</TitleText>
+                    <Subtitle>podręcznik dla liceum ogólnokształcącego i technikum : zakres podstawowy /</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Adamiak, Czesław</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Dubownik, Anna</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>3</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Świtoniak, Marcin</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>4</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Nowak, Marcin</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>5</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Szyda, Barbara</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>6</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Jamorska, Izabela</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>7</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Karasiewicz, Tomasz</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>8</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Pospieszyńska, Aleksandra</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>9</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Depczyńska, Aneta</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>10</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Jaworski, Piotr</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>11</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Ortman, Dariusz</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>12</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Leszko, Justyna</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>13</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Niedźwiecki, Jan</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>14</SequenceNumber>
+                <ContributorRole>Z99</ContributorRole>
+                <PersonNameInverted>Nowa Era</PersonNameInverted>
+            </Contributor>
+            <EditionType>NED</EditionType>
+            <EditionNumber>1</EditionNumber>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>pol</LanguageCode>
+            </Language>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectCode>Geografia (przedmiot szkolny)</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectCode>Edukacja i pedagogika</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectCode>Geografia i nauki o Ziemi</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>09</SubjectSchemeIdentifier>
+                <SubjectCode>91</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>09</SubjectSchemeIdentifier>
+                <SubjectCode>(075.3)</SubjectCode>
+            </Subject>
+        </DescriptiveDetail>
+        <PublishingDetail>
+            <Imprint>
+                <ImprintName>Nowa Era,</ImprintName>
+            </Imprint>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>NOWA ERA, spółka z o.o.</PublisherName>
+            </Publisher>
+            <CityOfPublication>Warszawa :</CityOfPublication>
+            <CountryOfPublication>PL</CountryOfPublication>
+            <PublishingDate>
+                <PublishingDateRole>09</PublishingDateRole>
+                <Date>20241021</Date>
+            </PublishingDate>
+        </PublishingDetail>
+    </Product>
+</ONIXMessage>
